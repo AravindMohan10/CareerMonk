@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pydantic
+feedparser
+groq
+anthropic
+python-dotenv
+fastapi
+uvicorn[standard]
